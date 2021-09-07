@@ -1,0 +1,11 @@
+
+
+
+
+What is fping?
+fping is a program to send ICMP echo probes to network hosts, similar to ping, but much better performing when pinging multiple hosts. fping has a very long history: Roland Schemers did publish a first version of it in 1992 and it has established itself since then as a standard tool for network diagnostics and statistics.
+
+fping --help will print all flags !
+
+i used this flags -A -g -q to find the range if the ip 
+![image](https://user-images.githubusercontent.com/60196040/132369840-437296e3-3889-4c23-b32c-2802e67ffbbd.png)
