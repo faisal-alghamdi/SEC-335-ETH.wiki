@@ -9,3 +9,21 @@ fping --help will print all flags !
 
 i used this flags -A -g -q to find the range if the ip 
 ![image](https://user-images.githubusercontent.com/60196040/132369840-437296e3-3889-4c23-b32c-2802e67ffbbd.png)
+
+
+4-
+nmap -sn 10.0.5.20 
+![image](https://user-images.githubusercontent.com/60196040/132371211-e260e538-2b86-4bb8-be6b-bf888f89eb00.png)
+
+
+
+5-
+
+Destination ports and protocols were used in test?
+
+PORT 80 – 443 – 46852 
+
+Nmap use TCP protocol 
+Fping use ICMP protocol
+
+
