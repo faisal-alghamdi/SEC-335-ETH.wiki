@@ -1,3 +1,7 @@
+1-
+ping the target and see the traffic on Wireshark 
+
+![image](https://user-images.githubusercontent.com/60196040/132378043-0d6f6f73-7951-4dd8-a3db-646de3cd55b8.png)
 
 -2 
 This script will ping ip's in the range of 10.0.5.2 - 10.0.5.50 and output of the list "up ip address" 
