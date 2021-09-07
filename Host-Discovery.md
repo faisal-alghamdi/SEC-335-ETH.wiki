@@ -33,3 +33,8 @@ nmap -sn 10.0.5.22
 ping 10.0.5.22
 
 ![image](https://user-images.githubusercontent.com/60196040/132373134-b158e776-4705-40d8-a796-2e74c6dbf858.png)
+
+7- 
+run the command with sudo 
+sudo nmap -sn 10.0.5.22
+![image](https://user-images.githubusercontent.com/60196040/132373994-09ee7889-9729-4a55-b094-ce09d19e9c88.png)
