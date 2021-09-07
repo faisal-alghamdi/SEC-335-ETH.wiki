@@ -1,4 +1,10 @@
 
+-2 
+This script will ping ip's in the range of 10.0.5.2 - 10.0.5.50 and output of the list "up ip address" 
+
+for ip in $(seq 2 50); do (ping 10.0.5.$ip -c 1 -W .5 > /dev/null && echo "10.0.5.$ip" &) ; done > sweep2.txt
+
+![image](https://user-images.githubusercontent.com/60196040/132376826-0cd5ed21-9d35-435e-9672-992632022d5d.png)
 
 
 
@@ -38,3 +44,5 @@ ping 10.0.5.22
 run the command with sudo 
 sudo nmap -sn 10.0.5.22
 ![image](https://user-images.githubusercontent.com/60196040/132373994-09ee7889-9729-4a55-b094-ce09d19e9c88.png)
+
+
