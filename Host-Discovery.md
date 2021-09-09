@@ -24,7 +24,8 @@ i used this flags -A -g -q to find the range if the ip
 ![image](https://user-images.githubusercontent.com/60196040/132369840-437296e3-3889-4c23-b32c-2802e67ffbbd.png)
 
 
-4-
+![image](https://user-images.githubusercontent.com/60196040/132728186-af5721c6-e115-45e3-b33b-7c2872bc2d83.png)
+
 nmap -sn 10.0.5.20 
 ![image](https://user-images.githubusercontent.com/60196040/132371211-e260e538-2b86-4bb8-be6b-bf888f89eb00.png)
 
