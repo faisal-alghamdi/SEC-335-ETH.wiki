@@ -41,7 +41,8 @@ PORT 80 – 443 – 46852
 Nmap use TCP protocol 
 Fping use ICMP protocol
 
-6-
+![image](https://user-images.githubusercontent.com/60196040/132728823-82df2e64-662c-474c-8f73-a5aaebfe700a.png)
+
 
 nmap -sn 10.0.5.22 
 
