@@ -31,7 +31,8 @@ nmap -sn 10.0.5.20
 
 
 
-5-
+![image](https://user-images.githubusercontent.com/60196040/132728622-ea9f33da-1c8e-4f37-b9dd-872a7ee3c144.png)
+
 
 Destination ports and protocols were used in test?
 
