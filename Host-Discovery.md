@@ -4,7 +4,8 @@ ping the target and see the traffic on Wireshark
 
 ![image](https://user-images.githubusercontent.com/60196040/132378043-0d6f6f73-7951-4dd8-a3db-646de3cd55b8.png)
 
--2 
+![image](https://user-images.githubusercontent.com/60196040/132727392-7353d589-d8cf-40a5-b34e-ee30c932cd31.png)
+
 This script will ping ip's in the range of 10.0.5.2 - 10.0.5.50 and output of the list "up ip address" 
 
 for ip in $(seq 2 50); do (ping 10.0.5.$ip -c 1 -W .5 > /dev/null && echo "10.0.5.$ip" &) ; done > sweep2.txt
