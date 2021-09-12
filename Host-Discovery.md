@@ -8,7 +8,7 @@ ping the target and see the traffic on Wireshark
 
 This script will ping ip's in the range of 10.0.5.2 - 10.0.5.50 and output of the list "up ip address" 
 
-for ip in $(seq 2 50); do (ping 10.0.5.$ip -c 1 -W .5 > /dev/null && echo "10.0.5.$ip" &) ; done > sweep2.txt
+`for ip in $(seq 2 50); do (ping 10.0.5.$ip -c 1 -W .5 > /dev/null && echo "10.0.5.$ip" &) ; done > sweep2.txt`
 
 ![image](https://user-images.githubusercontent.com/60196040/132376826-0cd5ed21-9d35-435e-9672-992632022d5d.png)
 
@@ -26,7 +26,7 @@ i used this flags -A -g -q to find the range if the ip
 
 ![image](https://user-images.githubusercontent.com/60196040/132728186-af5721c6-e115-45e3-b33b-7c2872bc2d83.png)
 
-nmap -sn 10.0.5.20 
+`nmap -sn 10.0.5.20` 
 ![image](https://user-images.githubusercontent.com/60196040/132371211-e260e538-2b86-4bb8-be6b-bf888f89eb00.png)
 
 
@@ -46,9 +46,9 @@ Fping use ICMP protocol
 
 
 
-nmap -sn 10.0.5.22 
+`nmap -sn 10.0.5.22` 
 
-ping 10.0.5.22
+`ping 10.0.5.22`
 
 
 ![image](https://user-images.githubusercontent.com/60196040/132373134-b158e776-4705-40d8-a796-2e74c6dbf858.png)
@@ -56,13 +56,14 @@ ping 10.0.5.22
 ![image](https://user-images.githubusercontent.com/60196040/132729074-7df9bc3f-3377-46fe-a6bf-80bdf69a649c.png)
 
 run the command with sudo 
-sudo nmap -sn 10.0.5.22
+`sudo nmap -sn 10.0.5.22`
 ![image](https://user-images.githubusercontent.com/60196040/132373994-09ee7889-9729-4a55-b094-ce09d19e9c88.png)
 
 ![image](https://user-images.githubusercontent.com/60196040/132729430-5271dbfd-43b4-4be3-8b8d-2afa4fbc9d8e.png)
 
 
-This command will conducts an nmap -sn scan of 10.0.5.2-50 
+This command will conducts an nmap -sn scan of 10.0.5.2-50
+ 
 `sudo nmap -T3 -sP -n 10.0.5.2-22 -oG - | awk '/Up$/{print $2}' |tee sweep.txt` 
 
 ![image](https://user-images.githubusercontent.com/60196040/132378508-e6307a06-3668-4588-b618-dc96deccf2b9.png)
