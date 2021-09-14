@@ -76,12 +76,6 @@ i used this flags -A -g -q to find the range if the ip
 ![image](https://user-images.githubusercontent.com/60196040/132728622-ea9f33da-1c8e-4f37-b9dd-872a7ee3c144.png)
 
 
-Destination ports and protocols were used in test?
-
-PORT 80 – 443 – 46852 
-
-Nmap use TCP protocol 
-Fping use ICMP protocol
 
 
 ![image](https://user-images.githubusercontent.com/60196040/132728823-82df2e64-662c-474c-8f73-a5aaebfe700a.png)
