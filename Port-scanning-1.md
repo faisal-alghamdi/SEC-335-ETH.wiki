@@ -30,7 +30,6 @@
 
 
 
-![image](https://user-images.githubusercontent.com/60196040/132728622-ea9f33da-1c8e-4f37-b9dd-872a7ee3c144.png)
 
 
 
@@ -39,16 +38,8 @@
 
 
 
-![image](https://user-images.githubusercontent.com/60196040/132373134-b158e776-4705-40d8-a796-2e74c6dbf858.png)
 
 
-
-![image](https://user-images.githubusercontent.com/60196040/132373994-09ee7889-9729-4a55-b094-ce09d19e9c88.png)
-
-
-
-
-![image](https://user-images.githubusercontent.com/60196040/132378508-e6307a06-3668-4588-b618-dc96deccf2b9.png)
 
 
 
