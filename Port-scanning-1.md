@@ -57,19 +57,16 @@ This script will ping ip's in the range of 10.0.5.2 - 10.0.5.50 and output of th
 ![image](https://user-images.githubusercontent.com/60196040/132727933-ea3bcc75-0ba6-41a3-a1b1-e28caf208443.png)
 
 
-What is fping?
-fping is a program to send ICMP echo probes to network hosts, similar to ping, but much better performing when pinging multiple hosts. fping has a very long history: Roland Schemers did publish a first version of it in 1992 and it has established itself since then as a standard tool for network diagnostics and statistics.
 
-fping --help will print all flags !
-
-i used this flags -A -g -q to find the range if the ip 
 ![image](https://user-images.githubusercontent.com/60196040/132369840-437296e3-3889-4c23-b32c-2802e67ffbbd.png)
 
 
-![image](https://user-images.githubusercontent.com/60196040/132728186-af5721c6-e115-45e3-b33b-7c2872bc2d83.png)
 
-`nmap -sn 10.0.5.20` 
-![image](https://user-images.githubusercontent.com/60196040/132371211-e260e538-2b86-4bb8-be6b-bf888f89eb00.png)
+
+
+
+
+
 
 
 
