@@ -97,9 +97,7 @@ Fping use ICMP protocol
 
 ![image](https://user-images.githubusercontent.com/60196040/132729074-7df9bc3f-3377-46fe-a6bf-80bdf69a649c.png)
 
-run the command with sudo 
-`sudo nmap -sn 10.0.5.22`
-![image](https://user-images.githubusercontent.com/60196040/132373994-09ee7889-9729-4a55-b094-ce09d19e9c88.png)
+
 
 ![image](https://user-images.githubusercontent.com/60196040/132729430-5271dbfd-43b4-4be3-8b8d-2afa4fbc9d8e.png)
 
