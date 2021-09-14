@@ -104,11 +104,9 @@ run the command with sudo
 ![image](https://user-images.githubusercontent.com/60196040/132729430-5271dbfd-43b4-4be3-8b8d-2afa4fbc9d8e.png)
 
 
-This command will conducts an nmap -sn scan of 10.0.5.2-50
- 
-`sudo nmap -T3 -sP -n 10.0.5.2-22 -oG - | awk '/Up$/{print $2}' |tee sweep.txt` 
 
-![image](https://user-images.githubusercontent.com/60196040/132378508-e6307a06-3668-4588-b618-dc96deccf2b9.png)
+
+
 
 
 
