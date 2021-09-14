@@ -30,33 +30,6 @@
 
 
 
-
-
-
-
-
-
-
-
-
-
- 
-
-![image](h
-
-
-![image](https://user-images.githubusercontent.com/60196040/132369840-437296e3-3889-4c23-b32c-2802e67ffbbd.png)
-
-
-
-
-
-
-
-
-
-
-
 ![image](https://user-images.githubusercontent.com/60196040/132728622-ea9f33da-1c8e-4f37-b9dd-872a7ee3c144.png)
 
 
