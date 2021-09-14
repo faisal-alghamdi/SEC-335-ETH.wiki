@@ -40,22 +40,9 @@
 
 
 
-![image](https://user-images.githubusercontent.com/60196040/132726590-6fb4ade6-5c2b-4f42-af88-6e8fd77c13f0.png)
+ 
 
-ping the target and see the traffic on Wireshark 
-
-![image](https://user-images.githubusercontent.com/60196040/132378043-0d6f6f73-7951-4dd8-a3db-646de3cd55b8.png)
-
-![image](https://user-images.githubusercontent.com/60196040/132727392-7353d589-d8cf-40a5-b34e-ee30c932cd31.png)
-
-This script will ping ip's in the range of 10.0.5.2 - 10.0.5.50 and output of the list "up ip address" 
-
-`for ip in $(seq 2 50); do (ping 10.0.5.$ip -c 1 -W .5 > /dev/null && echo "10.0.5.$ip" &) ; done > sweep2.txt`
-
-![image](https://user-images.githubusercontent.com/60196040/132376826-0cd5ed21-9d35-435e-9672-992632022d5d.png)
-
-![image](https://user-images.githubusercontent.com/60196040/132727933-ea3bcc75-0ba6-41a3-a1b1-e28caf208443.png)
-
+![image](h
 
 
 ![image](https://user-images.githubusercontent.com/60196040/132369840-437296e3-3889-4c23-b32c-2802e67ffbbd.png)
