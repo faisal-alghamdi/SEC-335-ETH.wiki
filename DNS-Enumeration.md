@@ -9,7 +9,7 @@ Create scrip that scan against 10.0.5.0/24 targeting the TCP port associated wit
 
 ![image](https://user-images.githubusercontent.com/60196040/132727392-7353d589-d8cf-40a5-b34e-ee30c932cd31.png)
 
-
+[[ portscaner code ]](https://github.com/faisal-alghamdi/SEC-335-ETH/blob/main/Port%20scanner%202)
 
 ![image](https://user-images.githubusercontent.com/60196040/132727933-ea3bcc75-0ba6-41a3-a1b1-e28caf208443.png)
 
