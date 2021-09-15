@@ -25,7 +25,7 @@ Create scrip that scan against 10.0.5.0/24 targeting the TCP port associated wit
 
 ![image](https://user-images.githubusercontent.com/60196040/132728186-af5721c6-e115-45e3-b33b-7c2872bc2d83.png)
 
-
+[[ Dns-resolver source code ]](https://github.com/faisal-alghamdi/SEC-335-ETH/blob/main/Dns-resolver)
 
 
 
