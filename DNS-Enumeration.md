@@ -31,6 +31,11 @@ Create scrip that scan against 10.0.5.0/24 targeting the TCP port associated wit
 
 ![image](https://user-images.githubusercontent.com/60196040/132728622-ea9f33da-1c8e-4f37-b9dd-872a7ee3c144.png)
 
+![image](https://user-images.githubusercontent.com/60196040/133503002-72712db4-1dfc-4935-b096-c7ef60e8fe73.png)
+ 
+-oG - sends "grepable" output to stdout, which gets piped to awk.
+/Up$/ selects only lines which end with "Up", representing hosts that are online.
+{print $2} prints the second whitespace-separated field, which is the IP address.
 
 
 
