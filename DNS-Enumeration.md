@@ -4,9 +4,7 @@ Create scrip that scan against 10.0.5.0/24 targeting the TCP port associated wit
   
 ![image](https://user-images.githubusercontent.com/60196040/133478749-b2d5b980-1e2e-4bae-a651-8c51503beac5.png)
 
-./dns-resolver.sh 10.0.5 10.0.5.22
 
-![image](https://user-images.githubusercontent.com/60196040/133483073-e6b5fb36-769d-4f91-8e3a-16f3ef1c81c2.png)
 
 
 ![image](https://user-images.githubusercontent.com/60196040/132727392-7353d589-d8cf-40a5-b34e-ee30c932cd31.png)
