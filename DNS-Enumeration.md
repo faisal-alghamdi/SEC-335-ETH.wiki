@@ -45,8 +45,17 @@ Create scrip that scan against 10.0.5.0/24 targeting the TCP port associated wit
 
 ![image](https://user-images.githubusercontent.com/60196040/132728823-82df2e64-662c-474c-8f73-a5aaebfe700a.png)
 
+This the command to cut and grep 
+
+sudo nmap -sL 10.0.5.0/24 --dns-servers 10.0.5.22 | grep local | cut -d ' ' -f 5,6
+
+-d, --delimiter=DELIM
+              use DELIM instead of TAB for field delimiter
 
 
+-f, --fields=LIST
+              select only these fields;  also print any line that contains no delimiter character, unless the -s option
+              is specified
 
 
 
