@@ -1,8 +1,4 @@
 
-[RESORCE PAGE CODE](url)
-
-
-
 ![image](https://user-images.githubusercontent.com/60196040/132726590-6fb4ade6-5c2b-4f42-af88-6e8fd77c13f0.png)
 
 * Professor Duane 
