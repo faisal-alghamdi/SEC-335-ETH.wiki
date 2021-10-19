@@ -41,8 +41,8 @@
 
 
 > Here i use python reverse engineer against shadow file 
-python -c 'import crypt; print crypt.crypt("1Donna", "$6$dcWhK1FA")'
-$6$dcWhK1FA$4WGnp15wmCJIE4Qn9dl/jbCviuZlUj0N/ILoIXkq4QpoaGaIwxetSEHqXq47yfyfrC6Pr0Zn9Ak.iBZ795fga0
+
+`python -c 'import crypt; print crypt.crypt("1Donna", "$6$dcWhK1FA")'`
 
 
 ![image](https://user-images.githubusercontent.com/60196040/137835598-5b75ab70-7181-455c-bea6-db07b20f5029.png)
@@ -50,16 +50,14 @@ $6$dcWhK1FA$4WGnp15wmCJIE4Qn9dl/jbCviuZlUj0N/ILoIXkq4QpoaGaIwxetSEHqXq47yfyfrC6P
 
 ![image](https://user-images.githubusercontent.com/60196040/132728823-82df2e64-662c-474c-8f73-a5aaebfe700a.png)
 
-> Here i run 
-hashcat -m 1800 -a 0 cracked.txt 3usersshadow.txt /usr/share/wordlists/rockyou.txt
+> Here i run `hashcat` against the `3usersshadow.txt` with the wordlist `rockyou.txt` to get the password for all the hashes 
+ 
+`hashcat -m 1800 -a 0 cracked.txt 3usersshadow.txt /usr/share/wordlists/rockyou.txt`
+
+![image](https://user-images.githubusercontent.com/60196040/137836311-ebaecdc2-116e-4d30-be1a-4048b7f82945.png)
 
 
 
-![image](https://user-images.githubusercontent.com/60196040/132729074-7df9bc3f-3377-46fe-a6bf-80bdf69a649c.png)
-
-
-
-![image](https://user-images.githubusercontent.com/60196040/132729430-5271dbfd-43b4-4be3-8b8d-2afa4fbc9d8e.png)
 
 
 
