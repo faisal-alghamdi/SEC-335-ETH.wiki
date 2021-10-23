@@ -1,0 +1,1 @@
+Host Discovery is one of the best things to start the reconnaissance. One of the difficult things that how to write the script. And this is what I benefited from in this lab.
