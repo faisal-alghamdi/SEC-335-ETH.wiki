@@ -47,9 +47,9 @@ I run `curl http://10.0.5.25/upload/faisal.php?cmd=./faisal4.sh`
 
 * 1- on kali box i listen on `port 4449`
 
-* 2- from widows i run this command use cmd.exe
+* 2- from widows i run this command use cmd.exe [POWERSHELL CODE](https://github.com/faisal-alghamdi/SEC-335-ETH/blob/main/powershell%20code)
 
-[RESORCE PAGE CODE](https://github.com/faisal-alghamdi/SEC-335-ETH/blob/main/powershell%20code)
+
 
 * 3- Note I disabled the firewall on windows 
  
@@ -64,7 +64,7 @@ I run `curl http://10.0.5.25/upload/faisal.php?cmd=./faisal4.sh`
 
 * 1- on kali box i listen on `port 4449`
 
-* 2- from `faisal.alghamdi@cyber@10.0.17.208` i run this command [RESORCE PAGE CODE](https://github.com/faisal-alghamdi/SEC-335-ETH/blob/main/python%20reverse%20shell)
+* 2- from `faisal.alghamdi@cyber@10.0.17.208` i run this command [PYTHON SCRIPT](https://github.com/faisal-alghamdi/SEC-335-ETH/blob/main/python%20reverse%20shell)
 
 `I GOT SHELL`
 
