@@ -47,6 +47,9 @@
 
 ![image](https://user-images.githubusercontent.com/60196040/132728823-82df2e64-662c-474c-8f73-a5aaebfe700a.png)
 
+> Here i investigate the metasploit2.shire.local
+
+![image](https://user-images.githubusercontent.com/60196040/144167921-84dace74-6a58-44ac-ba41-f54585e983c1.png)
 
 
 
@@ -54,9 +57,12 @@
 
 ![image](https://user-images.githubusercontent.com/60196040/132729074-7df9bc3f-3377-46fe-a6bf-80bdf69a649c.png)
 
+> Here i just add the RHOST IP and i run the exploit and i got ROOT
 
+![image](https://user-images.githubusercontent.com/60196040/144168127-3f457797-5ef6-433a-b5e1-21f3df41e57e.png)
 
-![image](https://user-images.githubusercontent.com/60196040/132729430-5271dbfd-43b4-4be3-8b8d-2afa4fbc9d8e.png)
+![image](https://user-images.githubusercontent.com/60196040/144168348-e27f6bbc-51e5-4f57-9f3e-e91ac45d1d6b.png)
+
 
 
 
